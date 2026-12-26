@@ -2,6 +2,7 @@
 genres:
   - horror
   - action
+directors_cut: https://slash13.eliasku.win/
 # See github.com/js13kGames/hello-world for supported frontmatter
 ---
 
